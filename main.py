@@ -5,3 +5,7 @@ def divide(a, b):
     else:
         return "Cannot divide by zero"
  
+def multi(a, b):
+    return a * b
+def add(a, b):
+    return a + b
