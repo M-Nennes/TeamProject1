@@ -32,19 +32,19 @@ def menu():
 
     operation_number = symbol
     match operation_number:
-        case "1":
+        case 1:
             print("You choose addition")
             box1= add(a, b)
             print(box1)
-        case "2":
+        case 2:
             print("You choose subtraction")
             box2= sub(a, b)
             print(box2)
-        case "3":
+        case 3:
             print("You choose multiplication")
             box3= multi(a, b)
             print(box3)
-        case "4":
+        case 4:
             print("You choose division")
             box4= divide(a, b)
             print(box4)
