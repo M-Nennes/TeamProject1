@@ -1,5 +1,19 @@
 # 8-12-2026
 
+def sub(a, b):
+    return a - b
+
+def divide(a, b):
+    if b != 0:
+        return a / b
+    else:
+        return "Cannot divide by zero"
+ 
+def multi(a, b):
+    return a * b
+def add(a, b):
+    return a + b
+
 def menu():
     print("---*This is a calculator menu*---")
     print("First, choose the [two argument numbers]")
@@ -34,3 +48,7 @@ def menu():
             print("You choose division")
             box4= divide(a, b)
             print(box4)
+
+if __name__ == "__main__":
+    menu()
+
